@@ -1,746 +1,147 @@
-<!-- ========================================================= -->
-
-<!--                    OUSSAMA TARIGHT                         -->
-
-<!--                  GITHUB PROFILE README                     -->
-
-<!-- ========================================================= -->
-
-<!-- ========================= HERO ========================== -->
-
 <p align="center">
-  <img
-    src="./assets/pixel-header%20(1).svg"
-    alt="Oussama Taright Pixel Header"
-    width="100%"
-  />
+  <img src="./assets/voxel/hero.gif" alt="Animated voxel city by the sea spelling OUSSAMATGHT, going from day to night while a plane tows a banner that reads Full-Stack Developer" width="100%">
 </p>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=800&color=00F6FF&center=true&vCenter=true&width=700&lines=FULL-STACK+DEVELOPER;NEXT.JS+%7C+TYPESCRIPT+%7C+REACT+NATIVE;BACKEND+%7C+APIs+%7C+DATABASES;BUILDING+REAL+WORLD+PRODUCTS;ALWAYS+LEARNING+%26+SHIPPING"
-    alt="Typing animation"
-  />
+  Full-stack developer and Computer Science student at USTHB, Algiers.<br>
+  I build web and mobile products end to end, from the interface down to the database.
 </p>
 
 <p align="center">
+  <a href="https://portfolio-mauve-iota-15.vercel.app/"><img src="./assets/voxel/btn-portfolio.png" alt="Portfolio" height="26"></a>
+  <a href="https://linkedin.com/in/taright-oussama"><img src="./assets/voxel/btn-linkedin.png" alt="LinkedIn" height="26"></a>
+  <a href="mailto:oussamatght6@gmail.com"><img src="./assets/voxel/btn-email.png" alt="Email" height="26"></a>
+  <a href="https://instagram.com/oussama_soul_"><img src="./assets/voxel/btn-instagram.png" alt="Instagram" height="26"></a>
+</p>
 
-  <a href="https://github.com/oussamatght">
-    <img
-      src="https://img.shields.io/badge/GitHub-oussamatght-111827?style=for-the-badge&logo=github&logoColor=white"
-      alt="GitHub"
-    />
-  </a>
+## Projects
 
-  <a href="https://linkedin.com/in/taright-oussama">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="./assets/voxel/wassla.gif" alt="Rotating 3D voxel model for WASSLA" width="260"></p>
+      <h3>WASSLA</h3>
+      <p><b>Marketplace live on Android and iOS</b></p>
+      <p>A real-world platform connecting customers, sellers, drivers and service providers, with real-time tracking. The production repository is private.</p>
+      <p><sub>React Native, Expo, Node.js, Express, MongoDB, Socket.io, Firebase</sub></p>
+      <p>
+        <a href="https://play.google.com/store/apps/details?id=com.wassla.dz.app"><img src="./assets/voxel/btn-google-play.png" alt="WASSLA on Google Play" height="26"></a>
+        <a href="https://apps.apple.com/us/app/wassla-app/id6782409544"><img src="./assets/voxel/btn-app-store.png" alt="WASSLA on the App Store" height="26"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="./assets/voxel/code-souls.gif" alt="Rotating 3D voxel model for Code Souls" width="260"></p>
+      <h3>Code Souls</h3>
+      <p><b>1st place, GDG Hackathon</b></p>
+      <p>An RPG that teaches web development. Players clear stages and boss fights by writing real HTML, CSS, JavaScript, TypeScript and React in the browser.</p>
+      <p><sub>Next.js, React, TypeScript, Tailwind CSS, Framer Motion</sub></p>
+      <p>
+        <a href="https://gdg-hack-frontend-738x.vercel.app/"><img src="./assets/voxel/btn-live.png" alt="Code Souls live demo" height="26"></a>
+        <a href="https://github.com/oussamatght/Code-Souls-FRONTEND-"><img src="./assets/voxel/btn-code.png" alt="Code Souls source code" height="26"></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="./assets/voxel/choufprice.gif" alt="Rotating 3D voxel model for ChoufPrice DZ" width="260"></p>
+      <h3>ChoufPrice DZ</h3>
+      <p><b>Live price monitoring for Algeria</b></p>
+      <p>A community platform to compare and report product prices across the 58 wilayas, with an interactive map, price alerts and voting.</p>
+      <p><sub>Next.js, TypeScript, Tailwind CSS, Leaflet, shadcn/ui, Zod</sub></p>
+      <p>
+        <a href="https://chouf-price-dz-platform.vercel.app/"><img src="./assets/voxel/btn-live.png" alt="ChoufPrice DZ live demo" height="26"></a>
+        <a href="https://github.com/oussamatght/ChoufPrice-DZ-Platform"><img src="./assets/voxel/btn-code.png" alt="ChoufPrice DZ source code" height="26"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="./assets/voxel/sakinah.gif" alt="Rotating 3D voxel model for Sakinah · سكينة" width="260"></p>
+      <h3>Sakinah · سكينة</h3>
+      <p><b>Arabic-first Islamic companion app</b></p>
+      <p>Quran with tafsir, prayer times, Qibla compass, hadith, adhkar and tasbih. Offline-first and open source, with no ads and no accounts.</p>
+      <p><sub>React Native, Expo, TypeScript, SQLite, TanStack Query</sub></p>
+      <p>
+        <a href="https://sakinah-plugin-website.vercel.app"><img src="./assets/voxel/btn-website.png" alt="Sakinah website" height="26"></a>
+        <a href="https://drive.google.com/file/d/1DM0AZ6NB7lZSKehBt7mA0zKl_PRPOpIB"><img src="./assets/voxel/btn-apk.png" alt="Download the Sakinah APK" height="26"></a>
+        <a href="https://github.com/oussamatght/Sakinah-App"><img src="./assets/voxel/btn-code.png" alt="Sakinah source code" height="26"></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="./assets/voxel/ai-agent.gif" alt="Rotating 3D voxel model for AI Agent" width="260"></p>
+      <h3>AI Agent</h3>
+      <p><b>Full-stack AI assistant</b></p>
+      <p>An assistant with interactive chat, smart request routing, API automation and persistent message history.</p>
+      <p><sub>Next.js, TypeScript, Tailwind CSS, MongoDB</sub></p>
+      <p>
+        <a href="https://oussama-ai-agent.onrender.com"><img src="./assets/voxel/btn-live.png" alt="AI Agent live demo" height="26"></a>
+        <a href="https://github.com/oussamatght/oussama-ai-agent-frontend"><img src="./assets/voxel/btn-code.png" alt="AI Agent source code" height="26"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="./assets/voxel/gcl-hub.gif" alt="Rotating 3D voxel model for GCL Hub" width="260"></p>
+      <h3>GCL Hub</h3>
+      <p><b>Best Development Team, GDG competition</b></p>
+      <p>A club and event platform where students discover events, join clubs, post to the community and get help from an AI assistant.</p>
+      <p><sub>Next.js, React, TypeScript, Tailwind CSS, CrewAI</sub></p>
+      <p>
+        <a href="https://club-student-hub.vercel.app"><img src="./assets/voxel/btn-live.png" alt="GCL Hub live demo" height="26"></a>
+        <a href="https://github.com/oussamatght/club-student-hub"><img src="./assets/voxel/btn-code.png" alt="GCL Hub source code" height="26"></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="./assets/voxel/task-force-echo.gif" alt="Rotating 3D voxel model for Task Force Echo" width="260"></p>
+      <h3>Task Force Echo</h3>
+      <p><b>Co-op zombie survival game, in development</b></p>
+      <p>A first-person military survival game for Roblox, played in co-op.</p>
+      <p><sub>Luau, Rojo, Roblox Studio</sub></p>
+      <p>
+        <a href="https://github.com/oussamatght/roblox-game"><img src="./assets/voxel/btn-code.png" alt="Task Force Echo source code" height="26"></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="./assets/voxel/n8n-automations.gif" alt="Rotating 3D voxel model for n8n Automations" width="260"></p>
+      <h3>n8n Automations</h3>
+      <p><b>Workflow collection</b></p>
+      <p>Automations that go from beginner flows to AI agents, RAG, API integrations and business processes.</p>
+      <p><sub>n8n, LLMs, RAG, REST APIs</sub></p>
+      <p>
+        <a href="https://github.com/oussamatght/n8n-automations"><img src="./assets/voxel/btn-code.png" alt="n8n Automations source code" height="26"></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-  <a href="mailto:oussamatght6@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
-  </a>
+I also create visual slides and practical material for teaching web development, from HTML and CSS to React and Git.
 
-  <a href="https://instagram.com/oussama_soul_">
-    <img
-      src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-      alt="Instagram"
-    />
-  </a>
+## Stack
 
+<p align="center">
+  <img src="./assets/voxel/stack.gif" alt="Four floating voxel layers with a request travelling between them. Interface: React, Next.js, TypeScript, React Native, Expo, Tailwind. API: Node.js, Express, NestJS, REST, Socket.io, JWT. Data: PostgreSQL, MongoDB, MySQL, Redis. Learning now: Docker, Linux, AWS, LLMs, RAG, n8n." width="100%">
 </p>
 
 <p align="center">
-  <img
-    src="./assets/pixel-divider.svg"
-    alt="divider"
-    width="100%"
-    height="16"
-  />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,c,ocaml,lua,html,css,react,nextjs,redux,tailwind,vite" alt="Languages and frontend tools">
+  <br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,mongodb,mysql,redis,androidstudio,git,docker,linux,aws,vercel,netlify" alt="Backend, database and DevOps tools">
 </p>
 
-<!-- ======================= ABOUT ME ======================== -->
-
-## 👨‍💻 About Me
-
-```ts
-const oussamaTaright = {
-  role: "Full-Stack Developer",
-  education: "Computer Science Student @ USTHB",
-
-  frontend: [
-    "React",
-    "Next.js",
-    "TypeScript",
-    "React Native",
-    "Tailwind CSS"
-  ],
-
-  backend: [
-    "Node.js",
-    "Express.js",
-    "NestJS",
-    "REST APIs"
-  ],
-
-  databases: [
-    "PostgreSQL",
-    "MongoDB",
-    "MySQL",
-    "Redis"
-  ],
-
-  currentlyLearning: [
-    "Docker",
-    "Linux",
-    "AWS",
-    "DevOps",
-    "AI Integration",
-    "LLMs",
-    "RAG",
-     "n8n"
-  ],
-
-  interests: [
-    "Clean Architecture",
-    "Scalable Applications",
-    "Developer Tools",
-    "AI-Powered Products",
-    "EdTech"
-  ]
-};
-```
-
-> I build full-stack web and mobile applications with a focus on clean architecture,
-> practical solutions, scalable systems, and polished user experiences.
+## Activity
 
 <p align="center">
-  <img
-    src="./assets/terminal-loader.svg"
-    alt="Terminal animation"
-    width="520"
-  />
-</p>
-
-<!-- ======================= CURRENT MISSION ================= -->
-
-
-
-
-<p align="center">
-  <img
-    src="./assets/pixel-divider.svg"
-    alt="divider"
-    width="100%"
-    height="16"
-  />
-</p>
-
-<!-- ======================= TECH STACK ====================== -->
-
-## 🧰 Tech Stack
-
-### 💻 Languages
-
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=ts,js,python,java,c,ocaml"
-    alt="Programming languages"
-  />
-</p>
-
-### 🎨 Frontend
-
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux,tailwind,vite"
-    alt="Frontend technologies"
-  />
-</p>
-
-### ⚙️ Backend
-
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=nodejs,express,nestjs"
-    alt="Backend technologies"
-  />
-</p>
-
-### 🗄️ Databases & Storage
-
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis"
-    alt="Databases"
-  />
-</p>
-
-### 📱 Mobile
-
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=react,androidstudio"
-    alt="Mobile technologies"
-  />
-</p>
-
-### 🐳 DevOps & Tools
-<p>
-  <img
-    src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vercel,netlify,vscode,powershell"
-    alt="DevOps and tools"
-  />
-  <img
-    src="https://cdn.simpleicons.org/n8n"
-    alt="n8n"
-    width="48"
-    height="48"
-  />
-</p>
-
-
-<p align="center">
-  <img
-    src="./assets/pixel-divider.svg"
-    alt="divider"
-    width="100%"
-    height="16"
-  />
-</p>
-
-<!-- ======================= 3D GRAPH ======================== -->
-
-## 🧊 3D Contribution Universe
-
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/oussamatght/oussamatght/main/profile-3d-contrib/profile-green-animate.svg"
-    alt="GitHub contribution activity"
-    width="95%"
-  />
-</p>
-<p align="center">
-  <sub>
-    ⚡ Automatically generated from GitHub contribution activity.
-  </sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+    <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D calendar of GitHub contributions" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <img
-    src="./assets/pixel-divider.svg"
-    alt="divider"
-    width="100%"
-    height="16"
-  />
-</p>
-
-<!-- ======================= GITHUB ANALYTICS ================= -->
-
-## 📊 GitHub Analytics
-
-<p align="center">
-
-<img
- src="./stats/github-stats.svg"
- alt="GitHub Statistics"
- width="48%"
-/>
-
-<img
- src="./stats/top-languages.svg"
- alt="Top Programming Languages"
- width="48%"
-/>
-
+  <img src="./stats/github-stats.svg" alt="GitHub statistics" height="180">
+  <img src="./stats/top-languages.svg" alt="Most used languages" height="180">
 </p>
 
 <p align="center">
-  <sub>
-    Generated automatically with GitHub Actions.
-  </sub>
-</p>
-
-<p align="center">
-  <img
-    src="./assets/pixel-divider.svg"
-    alt="divider"
-    width="100%"
-    height="16"
-  />
-</p>
-
-<!-- ===================== FEATURED PROJECTS ================= -->
-
-## 🚀 Featured Projects
-
-<!-- =========================== WASSLA ====================== -->
-
-### 🛒 WASSLA
-
-<p>
-  <b>Full-Stack Marketplace & Delivery Platform</b>
-</p>
-
-<p>
-  A real-world marketplace and delivery platform connecting customers,
-  sellers, drivers, and service providers.
-</p>
-
-```text
-React Native
-Expo
-Node.js
-Express.js
-MongoDB
-Socket.io
-Firebase
-Cloudinary
-REST APIs
-Real-Time Tracking
-Payment Integration
-```
-
-### 📱 Live Mobile Application
-
-<p align="center">
-
-  <a href="https://play.google.com/store/apps/details?id=com.wassla.dz.app">
-    <img
-      src="https://img.shields.io/badge/Google%20Play-LIVE-34A853?style=for-the-badge&logo=google-play&logoColor=white"
-      alt="WASSLA on Google Play"
-    />
-  </a>
-
-  <a href="https://apps.apple.com/us/app/wassla-app/id6782409544">
-    <img
-      src="https://img.shields.io/badge/App%20Store-LIVE-0A84FF?style=for-the-badge&logo=apple&logoColor=white"
-      alt="WASSLA on App Store"
-    />
-  </a>
-
-</p>
-
-<p align="center">
-  <sub>
-    🚀 WASSLA is live on both Android and iOS.
-  </sub>
-</p>
-
-<p>
-  <b>Note:</b> The production application repository is private.
-</p>
-
-<!-- ===================== AI AGENT ========================== -->
-
-### 🤖 Oussama AI Agent
-
-<p>
-  <b>AI-Powered Full-Stack Assistant Platform</b>
-</p>
-
-<p>
-  A modern AI agent platform built with Next.js and TypeScript,
-  designed around intelligent assistant capabilities, API automation,
-  interactive chat, and scalable data handling.
-</p>
-
-```text
-Next.js
-TypeScript
-React
-Tailwind CSS
-MongoDB
-AI Agents
-API Automation
-Interactive Chat
-REST APIs
-Responsive UI
-```
-
-<p>
-  <a href="https://github.com/oussamatght/oussama-ai-agent-frontend">
-    <img
-      src="https://img.shields.io/badge/VIEW%20PROJECT-00F6FF?style=for-the-badge&logo=github&logoColor=black"
-      alt="View AI Agent project"
-    />
-  </a>
-
-  <a href="https://oussama-ai-agent.onrender.com">
-    <img
-      src="https://img.shields.io/badge/LIVE%20DEMO-111827?style=for-the-badge&logo=render&logoColor=white"
-      alt="AI Agent live demo"
-    />
-  </a>
-</p>
-
-<!-- ===================== GDG HACK ========================== -->
-
-### 🏆 GDG Hack Frontend
-
-<p>
-  <b>🥇 1st Place — GDG Hackathon</b>
-</p>
-
-<p>
-  A gamified frontend learning platform where students learn,
-  practice, progress through stages, unlock challenges, and
-  participate in game-inspired learning experiences.
-</p>
-
-```text
-Next.js
-TypeScript
-React
-Tailwind CSS
-JWT
-REST APIs
-Vercel
-Gamification
-Multiplayer
-AI Chatbot
-```
-
-### 🎮 Core Experience
-
-```text
-        ┌──────────────┐
-        │    LESSON    │
-        └──────┬───────┘
-               ↓
-        ┌──────────────┐
-        │   PRACTICE   │
-        └──────┬───────┘
-               ↓
-        ┌──────────────┐
-        │   PROGRESS   │
-        └──────┬───────┘
-               ↓
-        ┌──────────────┐
-        │    UNLOCK    │
-        └──────┬───────┘
-               ↓
-        ┌──────────────────┐
-        │  BOSS / CHALLENGE│
-        └──────┬───────────┘
-               ↓
-        ┌──────────────┐
-        │    REWARD    │
-        └──────────────┘
-```
-
-<p>
-  <a href="https://github.com/oussamatght/GDG-HACK-FRONTEND">
-    <img
-      src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="GDG Hack Frontend GitHub repository"
-    />
-  </a>
-
-  <a href="https://gdg-hack-frontend-738x.vercel.app/">
-    <img
-      src="https://img.shields.io/badge/LIVE%20DEMO-00F6FF?style=for-the-badge&logo=vercel&logoColor=black"
-      alt="GDG Hack Frontend live demo"
-    />
-  </a>
-</p>
-
-<!-- ===================== CHOUFPRICE ======================== -->
-
-### 🇩🇿 ChoufPrice DZ
-
-<p>
-  <b>Live Price Monitoring Platform for Algeria</b>
-</p>
-
-<p>
-  A community-driven platform designed to help Algerians monitor,
-  compare, and share product prices across Algeria.
-</p>
-
-```text
-Next.js 16
-TypeScript
-Tailwind CSS
-Leaflet
-shadcn/ui
-Radix UI
-React Hook Form
-Zod
-JWT
-Vercel
-```
-
-### 📊 Platform Highlights
-
-```text
-58 Wilayas
-300+ Products
-54,900+ Price Reports
-Interactive Price Map
-Community Reports
-Price Alerts
-Community Chat
-Voting System
-Statistics Dashboard
-```
-
-<p>
-  <a href="https://github.com/oussamatght/ChoufPrice-DZ-Platform">
-    <img
-      src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="ChoufPrice DZ GitHub repository"
-    />
-  </a>
-
-  <a href="https://chouf-price-dz-platform.vercel.app/">
-    <img
-      src="https://img.shields.io/badge/LIVE%20DEMO-00F6FF?style=for-the-badge&logo=vercel&logoColor=black"
-      alt="ChoufPrice DZ live demo"
-    />
-  </a>
-</p>
-
-<!-- ======================= GCL HUB ========================= -->
-
-### 🌐 GCL Hub
-
-<p>
-  <b>GDG Club & Event Management Platform</b>
-</p>
-
-<p>
-  A modern platform for GDG communities where students can discover
-  events, join clubs, interact with communities, and access
-  AI-powered assistance.
-</p>
-
-```text
-Next.js
-React
-TypeScript
-Tailwind CSS
-shadcn/ui
-REST APIs
-Crew AI
-Axios
-LocalStorage
-Vercel
-Render
-```
-
-### 🏆 Achievement
-
-```text
-🥇 Best Development Team
-       │
-       ▼
-GDG Competition
-       │
-       ▼
-Modern Event Platform
-       │
-       ├── Events
-       ├── Clubs
-       ├── Posts
-       ├── Community
-       └── AI Assistant
-```
-
-<p>
-  <a href="https://github.com/oussamatght/club-student-hub">
-    <img
-      src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="GCL Hub GitHub repository"
-    />
-  </a>
-
-  <a href="https://club-student-hub.vercel.app">
-    <img
-      src="https://img.shields.io/badge/LIVE%20DEMO-00F6FF?style=for-the-badge&logo=vercel&logoColor=black"
-      alt="GCL Hub live demo"
-    />
-  </a>
-</p>
-
-<!-- ======================== SLIDES ========================= -->
-
-### 🎨 Web Development Slides
-
-<p>
-  <b>Interactive Educational Resources & Training Materials</b>
-</p>
-
-<p>
-  A growing collection of visual presentations and practical
-  learning materials for teaching modern web development.
-</p>
-
-```text
-HTML
-CSS
-JavaScript
-React
-Git
-GitHub
-SVG
-Web Development
-Workshops
-Training Materials
-```
-
-### 🧑‍🏫 Educational Focus
-
-```text
-HTML
-  ↓
-CSS
-  ↓
-JavaScript
-  ↓
-React
-  ↓
-Git & GitHub
-  ↓
-Modern Web Development
-```
-
-<p>
-  <a href="https://github.com/oussamatght/slides">
-    <img
-      src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Web Development Slides GitHub repository"
-    />
-  </a>
-</p>
-
-
-
-
-<p align="center">
-  <img
-    src="./assets/pixel-divider.svg"
-    alt="divider"
-    width="100%"
-    height="16"
-  />
-</p>
-<!-- ======================== SAKINAH APP ==================== -->
-
-### 🌙 Sakinah — سكينة
-
-<p>
-  <b>Arabic-First Islamic Mobile App</b>
-</p>
-
-<p>
-  A free, open-source, privacy-first Islamic companion app bringing
-  Quran, prayer times, Qibla, Hadith, Adhkar, and Tasbih into one calm
-  experience. Offline-first, with no ads and no accounts.
-</p>
-
-```text
-React Native
-Expo
-Expo Router
-TypeScript
-SQLite
-AsyncStorage
-TanStack Query
-Expo Notifications
-Expo Location
-Expo Sensors
-EAS Build
-```
-
-### 📱 App Highlights
-
-```text
-Full Quran (114 Surahs) + Tafsir
-Prayer Times + Adhan Notifications
-Live Qibla Compass
-Hadith Collections
-Adhkar & Tasbih
-Daily Wird & Favorites
-Offline-First · RTL-First
-```
-
-<p>
-  <a href="https://github.com/oussamatght/Sakinah-App">
-    <img
-      src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Sakinah App GitHub repository"
-    />
-  </a>
-
-  <a href="https://drive.google.com/file/d/1DM0AZ6NB7lZSKehBt7mA0zKl_PRPOpIB">
-    <img
-      src="https://img.shields.io/badge/DOWNLOAD-APK-34A853?style=for-the-badge&logo=android&logoColor=white"
-      alt="Download Sakinah APK"
-    />
-  </a>
-</p>
-
-<!-- ===================== SAKINAH WEB PLUGIN ================ -->
-
-### 🕌 Sakinah Web Plugin
-
-<p>
-  <b>Web Companion for the Sakinah Ecosystem</b>
-</p>
-
-<p>
-  A modern, Arabic-first responsive website for discovering Sakinah's
-  features, with an APK download and QR install flow, an Islamic
-  library overview, and full RTL support.
-</p>
-
-```text
-React
-TypeScript
-TanStack Start
-TanStack Router
-Vite
-Nitro
-Vercel
-RTL Support
-```
-
-<p>
-  <a href="https://github.com/oussamatght/sakinah-plugin-website">
-    <img
-      src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Sakinah Web Plugin GitHub repository"
-    />
-  </a>
-
-  <a href="https://sakinah-plugin-website.vercel.app">
-    <img
-      src="https://img.shields.io/badge/LIVE%20DEMO-00F6FF?style=for-the-badge&logo=vercel&logoColor=black"
-      alt="Sakinah Web Plugin live demo"
-    />
-  </a>
-</p>
-<!-- ======================== CONNECT ======================== -->
-
-
-<!-- ========================= FOOTER ======================== -->
-
-
-
-<p align="center">
-  <sub>
-    ⚡ Build things. Learn deeply. Ship consistently.
-  </sub>
-</p>
-
-<p align="center">
-  <sub>
-    © Oussama Taright
-  </sub>
+  <img src="./assets/voxel/footer.gif" alt="Voxel cargo ship passing a lighthouse at sunset, with the words: Build things. Learn deeply. Ship consistently." width="100%">
 </p>
