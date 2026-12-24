@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-mauve-iota-15.vercel.app/"><img src="./assets/voxel/btn-portfolio.png" alt="Portfolio" height="26"></a>
+  <a href="https://portfolio1-theta-plum-32.vercel.app/"><img src="./assets/voxel/btn-portfolio.png" alt="Portfolio" height="26"></a>
   <a href="https://linkedin.com/in/taright-oussama"><img src="./assets/voxel/btn-linkedin.png" alt="LinkedIn" height="26"></a>
   <a href="mailto:oussamatght6@gmail.com"><img src="./assets/voxel/btn-email.png" alt="Email" height="26"></a>
   <a href="https://instagram.com/oussama_soul_"><img src="./assets/voxel/btn-instagram.png" alt="Instagram" height="26"></a>
