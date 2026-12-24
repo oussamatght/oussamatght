@@ -21,8 +21,8 @@
 <img src="./assets/profile/tiers.webp" alt="Four stone tiers with an ember travelling between them. Interface: React, Next.js, TypeScript, React Native, Expo, Tailwind. API: Node.js, Express, NestJS, REST, Socket.io, JWT. Data: PostgreSQL, MongoDB, MySQL, Redis. Learning now: Docker, Linux, AWS, LLMs, RAG, n8n." width="100%" align="top">
 <img src="./assets/profile/icons.webp" alt="TypeScript, JavaScript, Python, Java, C, OCaml, Lua, HTML, CSS, React, Next.js, Redux, Tailwind CSS, Vite, Node.js, Express, NestJS, PostgreSQL, MongoDB, MySQL, Redis, Android Studio, Git, Docker, Linux, AWS, Vercel, Netlify" width="100%" align="top">
 <img src="./assets/profile/activity.webp" alt="Activity" width="100%" align="top">
-<img src="./profile-3d-contrib/profile-ember.svg" alt="3D calendar of GitHub contributions" width="100%" align="top">
-<img src="./stats/ember-panel.svg" alt="GitHub statistics and most used languages" width="100%" align="top">
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D calendar of GitHub contributions" width="100%" align="top">
+<a href="https://github.com/oussamatght"><img src="./stats/github-stats.svg" alt="GitHub statistics" width="50%" align="top"></a><a href="https://github.com/oussamatght"><img src="./stats/top-languages.svg" alt="Most used languages" width="50%" align="top"></a>
 <img src="./assets/profile/lake.webp" alt="A ferryman crosses a dark lake toward the castle, a lantern at the bow" width="100%" align="top">
 <img src="./assets/profile/closing.webp" alt="Build things. Learn deeply. Ship consistently." width="100%" align="top">
 </div>
